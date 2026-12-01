@@ -1,6 +1,6 @@
 {
   "name": "@denbi/cloud-portal-webapp",
-  "version": "4.1004.0",
+  "version": "4.1005.0",
   "description": "de.NBI Cloud Portal",
   "scripts": {
     "ng": "ng serve",
@@ -11,7 +11,7 @@
   "overrides": {
     "undici": "8.12.3",
     "@modelcontextprotocol/sdk": "1.32.2",
-    "glob": "14.0.4",
+    "glob": "14.0.6",
     "@tufjs/models": {
       "minimatch": "11.0.5"
     },
