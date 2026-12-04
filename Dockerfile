@@ -1,7 +1,7 @@
 # STAGE 1: Build
 
 # We label our stage as 'builder'
-FROM node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53 AS builder
+FROM node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS builder
 
 
 # Copy package.json and package-lock.json
