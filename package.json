@@ -86,7 +86,7 @@
   },
   
   "devDependencies": {
-    "@angular/build": "21.2.29",
+    "@angular/build": "22.3.2",
     "@angular-eslint/builder": "20.7.0",
     "@angular-eslint/eslint-plugin-template": "20.7.0",
     "@angular-eslint/schematics": "20.7.0",
